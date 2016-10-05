@@ -62,5 +62,5 @@ client.fileRequest(YOUR_FILE_REQUEST)
 
 ## More
 
-For more informations, do not hesitate to dive deeper in the documentation, you can find the full specs on each classes.
+For more informations, do not hesitate to dive deeper in the documentation, you can find the full specs of each classes.
 You can also look at the code as it is commented ;-)
