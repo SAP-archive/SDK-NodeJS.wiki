@@ -1,4 +1,6 @@
-The Client can be instanciated with a token and a language (both optional).
+# Instantiation
+
+The Client can be instantiated with a token and a language (both optional).
 
 ```javascript
 var client = new recastai.Client(YOUR_TOKEN, YOUR_LANGUAGE)
@@ -18,7 +20,18 @@ var client = new recastai.Client(YOUR_TOKEN, 'en')
 ```
 *The language is a lowercase 639-1 isocode.*
 
-# Text Converse
+# Attributes
+
+An instance of the Client class provides each of the following attributes:
+
+| Attributes    | Type                                                              |
+| -----------   | :-----------------------------------------------------------------|
+| token         | String: the request token from the Recast.AI platform             |
+| language      | String: the default language used to make the requests to the API |
+
+# Methods
+
+## Text Converse
 
 textConverse(text, options = { converseToken: YOUR_CONVERSE_TOKEN, token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
@@ -51,9 +64,7 @@ __If a language is provided:__ the language you've given is used for processing 
 
 __If no language is provided:__ the language of the text is detected and is used for processing if your bot has expressions for it, else your bot's primary language is used for processing.
 
-
-
-# Text Request
+## Text Request
 
 textRequest(text, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
@@ -85,7 +96,7 @@ __If a language is provided:__ the language you've given is used for processing 
 __If no language is provided:__ the language of the text is detected and is used for processing if your bot has expressions for it, else your bot's primary language is used for processing.
 
 
-# File Request
+## File Request
 
 fileRequest(file, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
