@@ -1,3 +1,5 @@
+# Instantiation
+
 An instance of Converse is generated after a call to the textConverse client method.
 
 If you seek more informations on how to use it, check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot).
