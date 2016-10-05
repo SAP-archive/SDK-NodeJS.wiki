@@ -16,3 +16,17 @@ This module is a Node.js interface to the [Recast.AI](https://recast.ai) API. It
 npm install --save recastai
 ```
 
+## Specs
+
+### Classes
+
+This module contains 5 classes, as follows:
+
+* Client is the client allowing you to make requests.
+* Converse contains the response from [Recast.AI](https://recast.ai) on /converse
+* Response contains the response from [Recast.AI](https://recast.ai) on /request
+* Entity represents an entity of the response
+* RecastError is the error returned by the module.
+
+Don't hesitate to dive into the code, it's commented ;)
+
