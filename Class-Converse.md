@@ -2,7 +2,7 @@
 
 An instance of Converse is generated after a call to the textConverse client method.
 
-If you seek more informations on how to use it, check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot).
+If you need more information on how to use it, check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot).
 
 # Attributes
 
@@ -67,7 +67,7 @@ client.textConverse(YOUR_TEXT)
 
 | Method          | Params         | Return                           |
 | --------------- |:--------------:| :-------------------------------------|
-| getMemory()     | key: String    | object: the memory of the onversation                |
+| getMemory()     | key: String    | object: the memory of the conversation                |
 
 If there is no key parameter provided, the entire memory is returned
 
@@ -93,7 +93,7 @@ The Converse class provides three static methods
 setMemory(token, converse_token, { key: {value} })
 
 This method allows you to modify the memory of a conversation.
-Please note that you can only set value whose key exists in your conversation on the platform.
+Please note that you can only set the value that has an existing key in the conversation on the platform.
 
 ```javascript
 // Example to set a city object in the memory
