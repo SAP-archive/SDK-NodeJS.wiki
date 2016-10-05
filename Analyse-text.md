@@ -60,7 +60,7 @@ client.fileRequest(YOUR_FILE_REQUEST)
   })
 ```
 
-## More
+# More
 
-For more informations, do not hesitate to dive deeper in the documentation, you can find the full specs of each classes.
+For more informations, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
 You can also look at the code as it is commented ;-)
