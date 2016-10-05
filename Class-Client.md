@@ -18,7 +18,7 @@ var client = new recastai.Client(YOUR_TOKEN, 'en')
 ```
 *The language is a lowercase 639-1 isocode.*
 
-## Text Converse
+# Text Converse
 
 textConverse(text, options = { converseToken: YOUR_CONVERSE_TOKEN, token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
@@ -52,7 +52,8 @@ __If a language is provided:__ the language you've given is used for processing 
 __If no language is provided:__ the language of the text is detected and is used for processing if your bot has expressions for it, else your bot's primary language is used for processing.
 
 
-## Text Request
+
+# Text Request
 
 textRequest(text, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
@@ -82,7 +83,9 @@ client.textRequest(YOUR_TOKEN, { language: YOUR_LANGUAGE })
 __If a language is provided:__ the language you've given is used for processing if your bot has expressions for it, else your bot's primary language is used.
 
 __If no language is provided:__ the language of the text is detected and is used for processing if your bot has expressions for it, else your bot's primary language is used for processing.
-## File Request
+
+
+# File Request
 
 fileRequest(file, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
