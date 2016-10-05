@@ -1,6 +1,6 @@
 You can use the [Recast.AI](https://recast.ai) API to bring your bot to life !
 
-Once you have created your bot on the [platform](https://recast.ai) and build your conversation flow in the 'build' tab of your bot's page, you can use this SDK to make it interact with the world.
+Once you have created your bot on the [platform](https://recast.ai) and built your conversation flow in the 'build' tab of your bot's page, you can use this SDK to make it interact with the world.
 
 # Usage
 
@@ -90,12 +90,12 @@ client.textConverse("What's the weather in Paris?")
   })
 ```
 
-An action is a wrapper around the intent detected, and contains, along with a slug and a reply, a boolean called 'done' that you can use to check if the current action is complete or not (if there's a missing knowledges for example).
+An action is a wrapper around the intent detected, and contains, along with a slug and a reply, a boolean called 'done' that you can use to check if the current action is complete or not (if there's a missing knowledge for example).
 
 ### Memory management
 
 Each conversation has an attribute - called 'memory' - used to store the knowledges extracted from the input it receives.
-For example, if you user starts the conversation by telling his name, and that you need it later in the conversation, you don't need to ask it him again, it will be stored in the 'memory' object.
+For example, if your user starts the conversation by telling his name, and you need it later in the conversation, you don't need to ask it him again, it will be stored in the 'memory' object.
 
 The Converse class provides a lot more attributes and methods - like static methods to help you manage the memory inside your conversations - documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Converse).
 
@@ -109,6 +109,6 @@ Here is a list of our starter kits, to help you connect your bot to a channel:
 
 # More
 
-For more informations, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
+For more information, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
 
 You can also look at the code as it is commented ;-)
