@@ -90,7 +90,7 @@ client.textConverse("What's the weather in Paris?")
   })
 ```
 
-An action is a wrapper around the intent detected, and contains, along with a slug and a reply, a boolean called 'done' that you can use to check if the current action is done or if there's a missing knowledge to complete it.
+An action is a wrapper around the intent detected, and contains, along with a slug and a reply, a boolean called 'done' that you can use to check if the current action is complete or not (if there's a missing knowledges for example).
 
 ### Memory management
 
