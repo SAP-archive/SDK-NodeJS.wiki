@@ -2,7 +2,7 @@ You can use the [Recast.AI](https://recast.ai) API to analyse your text or your 
 
 # Usage
 
-Start by instantiating a [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) instance, as showed in [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client).
+Start by instantiating a [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) instance, as showed on [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client).
 
 #### ES5
 ```javascript
@@ -62,5 +62,5 @@ client.fileRequest(YOUR_FILE_REQUEST)
 
 # More
 
-For more informations, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
+For more information, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
 You can also look at the code as it is commented ;-)
