@@ -43,7 +43,7 @@ client.textRequest(YOUR_TEXT)
 
 Use the fileRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response) object containing the enriched entities extracted from your audio file, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response)).
 
-Please note that the length of the audio is limited to 10 seconds.
+Please note that the length of the audio is limited to 10 seconds by call.
 
 ```javascript
 client.fileRequest(YOUR_FILE_REQUEST)
@@ -59,3 +59,8 @@ client.fileRequest(YOUR_FILE_REQUEST)
     // Handle error
   })
 ```
+
+## More
+
+For more informations, do not hesitate to dive deeper in the documentation, you can find the full specs on each classes.
+You can also look at the code as it is commented ;-)
