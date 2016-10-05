@@ -1,5 +1,3 @@
-
-## class Client
 The Client can be instanciated with a token and a language (both optional).
 
 ```javascript
