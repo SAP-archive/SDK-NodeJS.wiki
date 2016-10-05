@@ -38,7 +38,7 @@ client.textConverse(YOUR_TEXT)
   })
 ```
 
-#### ConverseToken
+### ConverseToken
 
 Each time you want to start a new conversation, just call textConverse without the optional converseToken parameter. In the response, you'll receive a new converseToken, corresponding to a fresh new conversation.
 
