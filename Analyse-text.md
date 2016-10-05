@@ -1,4 +1,4 @@
-You can use the [Recast.AI](https://recast.ai) API to analyse your text or your audio file, and extract enriched entities and intents from it.
+You can use the [Recast.AI](https://recast.ai) API to analyse your text or your audio file, and extract useful informations from it.
 
 # Usage
 
