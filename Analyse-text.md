@@ -28,10 +28,10 @@ Please note that the length of the text is limited to 256 chars by call.
 client.textRequest(YOUR_TEXT)
   .then(function(res) {
     // get the intent detected
-    const intent = res.intent()
+    var intent = res.intent()
    
     // get all the location entities extracted from your text
-    const locations = res.all('location')
+    var locations = res.all('location')
 
     // Do your code
   }).catch(function(err) {
@@ -49,10 +49,10 @@ Please note that the length of the audio is limited to 10 seconds by call.
 client.fileRequest(YOUR_FILE_REQUEST)
   .then(function(res) {
     // get the intent detected
-    const intent = res.intent()
+    var intent = res.intent()
    
     // get all the location entities extracted from your text
-    const locations = res.all('location')
+    var locations = res.all('location')
 
     // Do your code
   }).catch(function(err) {
