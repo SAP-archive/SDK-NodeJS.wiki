@@ -35,7 +35,7 @@ An instance of the Client class provides each of the following attributes:
 
 textConverse(text, options = { converseToken: YOUR_CONVERSE_TOKEN, token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
 
-Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more informations on how to use it.
+Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more information on how to use it.
 
 If you pass a token or a language in the options parameter, it will override your default client language or token.
 You can pass a proxy url in the options if needed.
