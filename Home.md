@@ -8,13 +8,19 @@ Recast.AI official SDK in Node.js
 
 ## Synospis
 
-This module is a Node.js interface to the [Recast.AI](https://recast.ai) API. It allows you to make request to your bots
+This module is a Node.js interface to the [Recast.AI](https://recast.ai) API.
 
 ## Installation
 
 ```bash
 npm install --save recastai
 ```
+
+## Usage
+
+This modules is a wrapper around the Recast.AI API, and allows you easily to:
+- analyze your text // Lien vers Analyse your text
+- build a bot // Lien vers Build your bot
 
 ## Specs
 
@@ -29,8 +35,3 @@ This module contains 5 classes, as follows:
 * RecastError is the error returned by the module.
 
 Don't hesitate to dive into the code, it's commented ;)
-
-## Usage
-
-// Lien vers Analyse your text
-// Lien vers Build your bot
