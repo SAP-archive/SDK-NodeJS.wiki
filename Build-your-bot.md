@@ -27,9 +27,12 @@ You can then interact with it using the textConverse method, as follows:
 ```javascript
 client.textConverse(YOUR_TEXT)
   .then(function(res) {
-    // Do your code
+    // get the next reply your bot can respond
+    var reply = res.reply()
 
-    
+    console.log(reply)
+
+    // Do your code
   }).catch(function(err) {
     // Handle error
   })
@@ -37,7 +40,36 @@ client.textConverse(YOUR_TEXT)
 
 #### ConverseToken
 
-// blabla on the converseToken
+Each time you want to start a new conversation, just call textConverse without the optional converseToken parameter. In the response, you'll receive a new converseToken, corresponding to a fresh new conversation.
+
+```javascript
+client.textConverse('I live in Paris.')
+   .then(function(res) {
+     
+   // get the converseToken
+   var myConverseToken = res.converseToken
+   
+   // Do your code 
+   }).catch(function(err) { 
+    // handle the error  
+   })
+```
+
+Then, you can pass it to the following textConverse calls to continue the previously started conversation and benefit from the informations already extracted.
+
+```javascript
+client.textConverse('What is the weather?', { converseToken: myConverseToken })
+  .then(function(res) {
+
+    // get the location variable set at the previous call of textConverse
+    var location = res.getMemory('location')
+
+  }).catch(function(err) {
+    // handle the error 
+  })
+```
+
+The Converse class provides a lot more attributes and methods, documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Converse).
 
 ## Connect
 
@@ -50,4 +82,5 @@ Here is a list of our starter kits, to help you connect your bot to a channel:
 # More
 
 For more informations, do not hesitate to dive deeper in the documentation, you'll find the full specs of each classes with attributes and methods detailed.
+
 You can also look at the code as it is commented ;-)
