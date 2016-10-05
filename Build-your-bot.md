@@ -69,7 +69,9 @@ client.textConverse('What is the weather?', { converseToken: myConverseToken })
   })
 ```
 
-The Converse class provides a lot more attributes and methods, documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Converse).
+### Memory management
+
+The Converse class provides a lot more attributes and methods - like static methods to help you manage the memory inside your conversations - documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Converse).
 
 ## Connect
 
