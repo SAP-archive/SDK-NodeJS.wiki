@@ -34,17 +34,3 @@ client.textRequest(YOUR_TEXT)
     // Handle error
   })
 ```
-
-
-## Specs
-
-### Classes
-
-This module contains 4 classes, as follows:
-
-* Client is the client allowing you to make requests.
-* Response contains the response from [Recast.AI](https://recast.ai).
-* Entity represents an entity of the response
-* RecastError is the error returned by the module.
-
-Don't hesitate to dive into the code, it's commented ;)
