@@ -1,8 +1,29 @@
-## class Converse
+An instance of Converse is generated after a call to the textConverse client method.
 
-An instance of Converse is generated after a call to textConverse
+If you seek more informations on how to use it, check the '[Build your bot](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot)' page
 
-### Get the first reply
+# Attributes
+
+An instance of the Converse class provides each of the following attributes:
+
+| Attributes    | Type                                                |
+| -----------   | :---------------------------------------------------|
+| raw           | String: the raw unparsed json response              |
+| source        | String: the user input                              |
+| replies       | Array[String]: all the replies                      |
+| action        | Object: the action of the response                  |
+| next_action   | Object: the next_action of the response             |
+| memory        | Object: the memory of the conversation              |
+| entities      | Array[Entity]: the array of entities                |
+| intents       | Array[object]: all the matched intents              |
+| converseToken | String: the conversation token                      |
+| language      | String: the language of the input                   |
+| timestamp     | String: the timestamp at the end of the processing  |
+| status        | String: the status of the response                  |
+
+# Methods
+
+## Get the first reply
 
 | Method        | Params | Return                    |
 | ------------- |:------:| :-------------------------|
@@ -19,7 +40,7 @@ client.textConverse(YOUR_TEXT)
   })
 ```
 
-### Join all the replies
+## Join all the replies
 
 | Method          | Params         | Return                            |
 | --------------- |:--------------:| :---------------------------------|
@@ -40,7 +61,7 @@ client.textConverse(YOUR_TEXT)
   })
 ```
 
-### Get the memory
+## Get the memory
 
 | Method          | Params         | Return                           |
 | --------------- |:--------------:| :-------------------------------------|
@@ -61,26 +82,7 @@ client.textConverse(YOUR_TEXT)
   })
 ```
 
-### Attributes
-
-Each of the following methods corresponds to a Converse attribute
-
-| Attributes    | Type                                                |
-| -----------   | :---------------------------------------------------|
-| raw           | String: the raw unparsed json response              |
-| source        | String: the user input                              |
-| replies       | Array[String]: all the replies                      |
-| action        | Object: the action of the response                  |
-| next_action   | Object: the next_action of the response             |
-| memory        | Object: the memory of the conversation              |
-| entities      | Array[Entity]: the array of entities                |
-| intents       | Array[object]: all the matched intents              |
-| converseToken | String: the conversation token                      |
-| language      | String: the language of the input                   |
-| timestamp     | String: the timestamp at the end of the processing  |
-| status        | String: the status of the response                  |
-
-## Static methods
+# Static methods
 
 The Converse class provides three static methods
 
