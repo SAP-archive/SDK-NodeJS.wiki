@@ -18,9 +18,9 @@ npm install --save recastai
 
 ## Usage
 
-This modules is a wrapper around the Recast.AI API, and allows you easily to:
-- analyze your text // Lien vers Analyse your text
-- build a bot // Lien vers Build your bot
+This module is a wrapper around the Recast.AI API, and allows you to:
+* analyze your text // Lien vers Analyse your text
+* build a bot // Lien vers Build your bot
 
 ## Specs
 
