@@ -30,3 +30,7 @@ This module contains 5 classes, as follows:
 
 Don't hesitate to dive into the code, it's commented ;)
 
+## Usage
+
+// Lien vers Analyse your text
+// Lien vers Build your bot
