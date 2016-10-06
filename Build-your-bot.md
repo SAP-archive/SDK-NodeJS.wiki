@@ -38,14 +38,13 @@ client.textConverse(YOUR_TEXT)
   })
 ```
 
-### ConversationToken
+### Conversation Token
 
 Each time you want to start a new conversation, just call textConverse without the optional conversationToken parameter. In the response, you'll receive a new conversationToken, corresponding to a fresh new conversation.
 
 #### Note that you can also pass your own conversationToken. It can be useful if you use a channel that already provides you unique conversation tokens.
 
 ```javascript
-
 var myConversationToken = null
 
 client.textConverse('I live in Paris.')
@@ -69,6 +68,7 @@ client.textConverse('What is the weather?', { conversationToken: myConversationT
     // get the location variable set at the previous call of textConverse
     var location = res.getMemory('location')
 
+    // Do your code
   }).catch(function(err) {
     // handle the error 
   })
@@ -100,7 +100,7 @@ An action is a wrapper around the intent detected, and contains, along with a sl
 Each conversation has an attribute - called 'memory' - used to store the knowledges extracted from the input it receives.
 For example, if your user starts the conversation by telling his name, and you need it later in the conversation, you don't need to ask it him again, it will be stored in the 'memory' object.
 
-The Converse class provides a lot more attributes and methods - like static methods to help you manage the memory inside your conversations - documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Converse).
+The Conversation class provides a lot more attributes and methods - like static methods to help you manage the memory inside your conversations - documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Conversation).
 
 ## Connect
 
