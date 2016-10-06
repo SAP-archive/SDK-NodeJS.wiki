@@ -8,20 +8,20 @@ If you need more information on how to use it, check [this page](https://github.
 
 An instance of the Converse class provides each of the following attributes:
 
-| Attributes    | Type                                                |
-| -----------   | :---------------------------------------------------|
-| raw           | String: the raw unparsed json response              |
-| source        | String: the user input                              |
-| replies       | Array[String]: all the replies                      |
-| action        | Object: the action of the response                  |
-| next_action   | Object: the next_action of the response             |
-| memory        | Object: the memory of the conversation              |
-| entities      | Array[Entity]: the array of entities                |
-| intents       | Array[object]: all the matched intents              |
-| converseToken | String: the conversation token                      |
-| language      | String: the language of the input                   |
-| timestamp     | String: the timestamp at the end of the processing  |
-| status        | String: the status of the response                  |
+| Attributes        | Type                                                |
+| -----------       | :---------------------------------------------------|
+| raw               | String: the raw unparsed json response              |
+| source            | String: the user input                              |
+| replies           | Array[String]: all the replies                      |
+| action            | Object: the action of the response                  |
+| next_action       | Object: the next_action of the response             |
+| memory            | Object: the memory of the conversation              |
+| entities          | Array[Entity]: the array of entities                |
+| intents           | Array[object]: all the matched intents              |
+| conversationToken | String: the conversation token                      |
+| language          | String: the language of the input                   |
+| timestamp         | String: the timestamp at the end of the processing  |
+| status            | String: the status of the response                  |
 
 # Methods
 
@@ -90,17 +90,17 @@ The Converse class provides three static methods
 
 ## setMemory
 
-setMemory(token, converse_token, { key: {value} })
+setMemory(token, conversation_token, { key: {value} })
 
 This method allows you to modify the memory of a conversation.
 Please note that you can only set the value that has an existing key in the conversation on the platform.
 
 ```javascript
 // Example to set a city object in the memory
-Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSE_TOKEN, { city: { value: 'Paris' } })
+Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, { city: { value: 'Paris' } })
 
 // Example to set an ingredient object in the memory
-Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSE_TOKEN, {
+Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, {
   ingredient: {
     value: 'asparagus',
     type: 'vegetable',
@@ -112,22 +112,22 @@ Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSE_TOKEN, {
 
 ## resetMemory
 
-resetMemory(token, converse_token, key)
+resetMemory(token, conversation_token, key)
 
 This method allows you to reset a specific field in the memory of a conversation.
 
 ```javascript
 // Example to reset the city object in memory
-Converse.resetMemory(YOUR_TOKEN, YOUR_CONVERSE_TOKEN, 'city')
+Converse.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, 'city')
 ```
 
 ## resetConversation
 
-resetConversation(token, converse_token)
+resetConversation(token, conversation_token)
 
 This method allows you to reset the entire memory of a conversation.
 
 ```javascript
 // Reset the conversation
-Converse.resetConversation(YOUR_TOKEN, YOUR_CONVERSE_TOKEN)
+Converse.resetConversation(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
 ```
