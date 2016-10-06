@@ -2,7 +2,7 @@ An instance of the Entity class is instantiated either by the Conversation or th
 
 # Attributes
 
-Each of the following methods corresponds to a Response attribute
+Each of the following methods corresponds to a Entity attribute
 
 | Attributes  | Description                                                   |
 | ----------- |:--------------------------------------------------------------|
