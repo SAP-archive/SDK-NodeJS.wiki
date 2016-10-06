@@ -76,14 +76,17 @@ client.textConverse('What is the weather?', { conversationToken: myConversationT
 
 ### Action
 
-In the response you get from calling textConverse, you can access an action object as follows:
+In the response you get from calling textConverse, you can access action objects as follows:
 
 ```javascript
 client.textConverse("What's the weather in Paris?")
   .then(function(res) {
 
     // get the action from the response
-    var action = res.action  
+    var action = res.action
+
+    // or the next actions
+    var actions = res.next_actions
    
     // if the action is done...
     if (action && action.done) {
