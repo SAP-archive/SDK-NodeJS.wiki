@@ -1,12 +1,12 @@
 # Instantiation
 
-An instance of Converse is generated after a call to the textConverse client method.
+An instance of Conversation is generated after a call to the textConverse client method.
 
 If you need more information on how to use it, check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot).
 
 # Attributes
 
-An instance of the Converse class provides each of the following attributes:
+An instance of the Conversation class provides each of the following attributes:
 
 | Attributes        | Type                                                |
 | -----------       | :---------------------------------------------------|
@@ -86,7 +86,7 @@ client.textConverse(YOUR_TEXT)
 
 # Static methods
 
-The Converse class provides three static methods
+The Conversation class provides three static methods
 
 ## setMemory
 
@@ -97,10 +97,10 @@ Please note that you can only set the value that has an existing key in the conv
 
 ```javascript
 // Example to set a city object in the memory
-Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, { city: { value: 'Paris' } })
+Conversation.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, { city: { value: 'Paris' } })
 
 // Example to set an ingredient object in the memory
-Converse.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, {
+Conversation.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, {
   ingredient: {
     value: 'asparagus',
     type: 'vegetable',
@@ -118,16 +118,19 @@ This method allows you to reset a specific field in the memory of a conversation
 
 ```javascript
 // Example to reset the city object in memory
-Converse.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, 'city')
+Conversation.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, 'city')
+
+// Example to reset the whole memory
+Conversation.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
 ```
 
 ## resetConversation
 
 resetConversation(token, conversation_token)
 
-This method allows you to reset the entire memory of a conversation.
+This method allows you to reset the entire conversation, from its memory to its action already done.
 
 ```javascript
 // Reset the conversation
-Converse.resetConversation(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
+Conversation.resetConversation(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
 ```
