@@ -11,13 +11,14 @@ An instance of the Conversation class provides each of the following attributes:
 | Attributes        | Type                                                |
 | -----------       | :---------------------------------------------------|
 | raw               | String: the raw unparsed json response              |
+| uuid              | String: the universal unique id of the api call     |
 | source            | String: the user input                              |
 | replies           | Array[String]: all the replies                      |
-| action            | Object: the action of the response                  |
-| next_action       | Object: the next_action of the response             |
+| action            | Object: the action of the conversation              |
+| next_actions      | Array[Object]: the next actions of the conversation |
 | memory            | Object: the memory of the conversation              |
 | entities          | Array[Entity]: the array of entities                |
-| intents           | Array[object]: all the matched intents              |
+| intents           | Array[Object]: all the matched intents              |
 | conversationToken | String: the conversation token                      |
 | language          | String: the language of the input                   |
 | timestamp         | String: the timestamp at the end of the processing  |
@@ -29,7 +30,7 @@ An instance of the Conversation class provides each of the following attributes:
 
 | Method        | Params | Return                    |
 | ------------- |:------:| :-------------------------|
-| reply()       |        | String: the first reply    |
+| reply()       |        | String: the first reply   |
 
 ```javascript
 client.textConverse(YOUR_TEXT)
@@ -38,6 +39,23 @@ client.textConverse(YOUR_TEXT)
     var reply = res.reply()
 
     console.log(reply)
+
+  })
+```
+
+## Get the first next action
+
+| Method        | Params | Return                        |
+| ------------- |:------:| :---------------------------- |
+| next_action() |        | String: the first next action |
+
+```javascript
+client.textConverse(YOUR_TEXT)
+  .then(function(res) {
+
+    var action = res.next_action()
+
+    console.log(action)
 
   })
 ```
@@ -88,7 +106,7 @@ client.textConverse(YOUR_TEXT)
 
 The Conversation class provides three static methods
 
-## setMemory
+## Set the memory
 
 setMemory(token, conversation_token, { key: {value} })
 
@@ -110,7 +128,7 @@ Conversation.setMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, {
 
 ```
 
-## resetMemory
+## Reset the memory
 
 resetMemory(token, conversation_token, key)
 
@@ -124,7 +142,7 @@ Conversation.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN, 'city')
 Conversation.resetMemory(YOUR_TOKEN, YOUR_CONVERSATION_TOKEN)
 ```
 
-## resetConversation
+## Reset the conversation
 
 resetConversation(token, conversation_token)
 
