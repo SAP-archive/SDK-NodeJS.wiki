@@ -48,7 +48,6 @@ client.textRequest(YOUR_TEXT)
 | ------------- |:-------------:| :-------------------------|
 | get(name)     | name: String  | Entity: the first Entity matched  |
 
-
 ```javascript
 client.textRequest(YOUR_TEXT)
   .then(function(res) {
