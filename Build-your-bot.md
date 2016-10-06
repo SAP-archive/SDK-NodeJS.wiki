@@ -38,18 +38,21 @@ client.textConverse(YOUR_TEXT)
   })
 ```
 
-### ConverseToken
+### ConversationToken
 
-Each time you want to start a new conversation, just call textConverse without the optional converseToken parameter. In the response, you'll receive a new converseToken, corresponding to a fresh new conversation.
+Each time you want to start a new conversation, just call textConverse without the optional conversationToken parameter. In the response, you'll receive a new conversationToken, corresponding to a fresh new conversation.
 
-#### Note that you can also pass your own converseToken. It can be useful if you use a channel that already provides you unique conversation tokens.
+#### Note that you can also pass your own conversationToken. It can be useful if you use a channel that already provides you unique conversation tokens.
 
 ```javascript
+
+var myConversationToken = null
+
 client.textConverse('I live in Paris.')
    .then(function(res) {
      
-   // get the converseToken
-   var myConverseToken = res.converseToken
+   // get the conversationToken
+   myConversationToken = res.conversationToken
    
    // Do your code 
    }).catch(function(err) { 
@@ -60,7 +63,7 @@ client.textConverse('I live in Paris.')
 Then, you can pass it to the following textConverse calls to continue the previously started conversation and benefit from the informations already extracted.
 
 ```javascript
-client.textConverse('What is the weather?', { converseToken: myConverseToken })
+client.textConverse('What is the weather?', { conversationToken: myConversationToken })
   .then(function(res) {
 
     // get the location variable set at the previous call of textConverse
