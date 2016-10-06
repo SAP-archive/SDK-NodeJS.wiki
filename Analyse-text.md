@@ -46,7 +46,7 @@ Use the fileRequest method of the client, and after a call to our API, we will r
 Please note that the length of the audio is limited to 10 seconds by call.
 
 ```javascript
-client.fileRequest(YOUR_FILE_REQUEST)
+client.fileRequest(YOUR_FILE)
   .then(function(res) {
     // get the intent detected
     var intent = res.intent()
