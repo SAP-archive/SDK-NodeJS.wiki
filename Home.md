@@ -24,7 +24,7 @@ npm install --save recastai
 This module contains 5 classes, as follows:
 
 * [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Client) is the client allowing you to make requests.
-* [Converse](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Converse) wraps the response from a call to [Recast.AI](https://recast.ai) API with the textConverse Client method.
+* [Conversation](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Conversation) wraps the response from a call to [Recast.AI](https://recast.ai) API with the textConverse Client method.
 * [Response](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response) wraps the response from a call to [Recast.AI](https://recast.ai) API with the textRequest or fileRequest Client methods. 
 * [Entity](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Entity) represents an entity extracted from an input.
 * [RecastError](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-RecastError) is the error returned by the module.
