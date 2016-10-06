@@ -33,7 +33,7 @@ An instance of the Client class provides each of the following attributes:
 
 ## Text Converse
 
-textConverse(text, options = { conversationToken: YOUR_CONVERSATION_TOKEN, token: YOUR_TOKEN, language: YOUR_LANGUAGE, proxy: YOUR_PROXY_URL })
+textConverse(text, options = { token: YOUR_TOKEN, language: YOUR_LANGUAGE, conversationToken: YOUR_CONVERSATION_TOKEN, memory: YOUR_MEMORY, proxy: YOUR_PROXY_URL })
 
 Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more information on how to use this method.
 
