@@ -105,6 +105,8 @@ For example, if your user starts the conversation by telling his name, and you n
 
 The Conversation class provides a lot more attributes and methods - like static methods to help you manage the memory inside your conversations - documented [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Conversation).
 
+You can also start a conversation with a default memory by passing it as an optional parameter to text_converse.
+
 ## Connect
 
 Here is a list of our starter kits, to help you connect your bot to a channel:
