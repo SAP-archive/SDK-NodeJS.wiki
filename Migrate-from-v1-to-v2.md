@@ -1,7 +1,6 @@
-For a good migration from V1 to V2 json, you need to change some little things on your code.
-We will see together what can change with the new version of the json:
+For a proper migration from V1 to V2 json, you need to change some things in your code. We will see together what are those changes within this new version of the json:
 
-Firstly, before you making: 
+Before, you used to do this:
 
  ```javascript
 var recastai = require('recastai')
@@ -17,7 +16,7 @@ client.textRequest(YOUR_TEXT, function(res, err) {
 })
 ```
 
-Now you need to use .then and not the callback, so make:
+Now you need to use .then like this :
 
  ```javascript
 var recastai = require('recastai')
@@ -36,9 +35,10 @@ client.textRequest(YOUR_TEXT)
   })
 ```
 
-In the json V2, some changements are presents, but not really impacting your code through the SDK.
+In the json V2, there are some changes, but they don’t necessarily impact your code.
 
-For a better comprehension of this changement, like intent was an array of string, but now it's an array of object, i will give you the Json v1 and the v2 for you can see all differences can impact your project.
+For a better understanding of theses changes, an example is the intent was an array of string, now it's an array of object, see below the json v1 and v2 in order to see all differences that could impact your project.
+
 
 The json v1: 
 
