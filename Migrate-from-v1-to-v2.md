@@ -157,3 +157,5 @@ and the json v2 for the same sentence:
   "status": 200
 }
 ```
+
+For more in depth explanation of those changes, and what motivated them, click [here](https://blog.recast.ai/introducing-json-v2)
