@@ -10,7 +10,7 @@ Start by instantiating a [Client](https://github.com/RecastAI/SDK-NodeJS/wiki/Cl
 ```javascript
 var recastai = require('recastai')
 
-var client = new recastai.Client(YOUR_TEXT, YOUR_LANGUAGE)
+var client = new recastai.Client(YOUR_TOKEN, YOUR_LANGUAGE)
 ```
 
 #### ES6
