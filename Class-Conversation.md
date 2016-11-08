@@ -95,7 +95,7 @@ client.textConverse(YOUR_TEXT)
 
     var city = res.getMemory('city')
 
-    if (city.value === 'Paris') {
+    if (city.raw === 'Paris') {
       // Do your code
     }
 
