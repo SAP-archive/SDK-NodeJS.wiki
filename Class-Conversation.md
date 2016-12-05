@@ -53,7 +53,7 @@ client.textConverse(YOUR_TEXT)
 client.textConverse(YOUR_TEXT)
   .then(function(res) {
 
-    var action = res.next_action()
+    var action = res.nextAction()
 
     console.log(action)
 
