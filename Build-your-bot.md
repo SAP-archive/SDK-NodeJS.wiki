@@ -51,7 +51,7 @@ client.textConverse('I live in Paris.')
    .then(function(res) {
      
    // get the conversationToken
-   myConversationToken = res.conversationToken
+   myConversationToken = res.conversation_token
    
    // Do your code 
    }).catch(function(err) { 
