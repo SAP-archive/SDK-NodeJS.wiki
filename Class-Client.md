@@ -52,7 +52,7 @@ client.textConverse(YOUR_TEXT)
 ```javascript
 // With optional parameters
 
-client.textConverse(YOUR_TEXT, { conversationToken: YOUR_CONVERSATION_TOKEN })
+client.textConverse(YOUR_TEXT, { conversationToken: YOUR_CONVERSATION_TOKEN, language: YOUR_LANGUAGE })
   .then(function(res) => {
     // Do your code
   }).catch(function(err) => {
@@ -60,11 +60,11 @@ client.textConverse(YOUR_TEXT, { conversationToken: YOUR_CONVERSATION_TOKEN })
   })
 ```
 
+__If a conversation_token is provided:__ Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more information
+
 __If a language is provided:__ the language you've given is used for processing if your bot has expressions for it, else your bot's primary language is used.
 
 __If no language is provided:__ the language of the text is detected and is used for processing if your bot has expressions for it, else your bot's primary language is used for processing.
-
-__If a conversation_token is provided:__ Please check [this page](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot) to get more information
 
 ## Text Request
 
