@@ -18,7 +18,7 @@ import { Client } from 'recastai'
 const client = new Client(YOUR_TOKEN, YOUR_LANGUAGE)
 ```
 
-## Text analyse
+## Text analysis
 
 Use the textRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response) object containing the enriched entities extracted from your text, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response)).
 
@@ -39,7 +39,7 @@ client.textRequest(YOUR_TEXT)
   })
 ```
 
-## Audio analyse
+## Audio analysis
 
 Use the fileRequest method of the client, and after a call to our API, we will return to you a [Response](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response) object containing the enriched entities extracted from your audio file, the intents detected and some more useful informations (a comprehensive list can be found [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Response)).
 
