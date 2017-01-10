@@ -15,7 +15,7 @@ An instance of the Conversation class provides each of the following attributes:
 | source            | String: the user input                              |
 | replies           | Array[String]: all the replies                      |
 | action            | Object: the action of the conversation              |
-| next_actions      | Array[Object]: the next actions of the conversation |
+| nextActions       | Array[Object]: the next actions of the conversation |
 | memory            | Object: the memory of the conversation              |
 | entities          | Array[Entity]: the array of entities                |
 | intents           | Array[Object]: all the matched intents              |
