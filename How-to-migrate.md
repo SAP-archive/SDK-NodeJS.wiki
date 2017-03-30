@@ -30,7 +30,7 @@ We have also changed the name of some methods, so they are more friendly and ref
 | fileRequest     | analyseFile  |
 | textConverse    | converseText |
 
-Check [here]() if you want more details on the **request** API, and [here]() if you're more interested in the **converse** API.
+Check [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Analyse-text) if you want more details on the **request** API, and [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Manage-your-conversation) if you're more interested in the **converse** API.
 
 ## Connect
 
@@ -81,4 +81,4 @@ function onMessage (message) {
 }
 ```
 
-You can find more details on the functions and classes related to the **connect** API [here]().
+You can find more details on the functions and classes related to the **connect** API [here](https://github.com/RecastAI/SDK-NodeJS/wiki/Receive-and-send-messages).
