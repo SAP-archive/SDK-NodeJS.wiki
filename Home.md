@@ -31,7 +31,7 @@ Extracting one single API:
 ```js
 var recastai = require('recastai')
 
-var converse = new recastai.converse('YOUR_TOKEN')
+var request = new recastai.request('YOUR_TOKEN')
 ```
 
 #### ES6
@@ -45,9 +45,9 @@ const client = new recastai('YOUR_TOKEN')
 
 Extracting one single API:
 ```js
-import { converse } from 'recastai'
+import { request } from 'recastai'
 
-const converse = new connect('YOUR_TOKEN')
+const request = new connect('YOUR_TOKEN')
 ```
 
 ## More
