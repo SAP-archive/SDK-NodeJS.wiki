@@ -47,7 +47,7 @@ Extracting one single API:
 ```js
 import { request } from 'recastai'
 
-const request = new connect('YOUR_TOKEN')
+const request = new request('YOUR_TOKEN')
 ```
 
 ## More
