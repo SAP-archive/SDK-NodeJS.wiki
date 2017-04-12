@@ -147,7 +147,9 @@ An instance of the Conversation class provides each of the following attributes:
 | entities          | Array[Entity]: the array of entities                |
 | intents           | Array[Object]: all the matched intents              |
 | conversationToken | String: the conversation token                      |
+| sentiment         | String: the sentiment of the processed input        |
 | language          | String: the language of the input                   |
+| processing_language    | String: the language used to process the input |
 | version           | String: the version of the json                     |
 | timestamp         | String: the timestamp at the end of the processing  |
 | status            | String: the status of the response                  |
@@ -226,6 +228,17 @@ client.converseText('YOUR_TEXT')
 
   })
 ```
+
+#### Sentiment helpers
+
+| Method        | Params | Return                                               |
+| ------------- |-------:| :----------------------------------------------------|
+| isVPositive() |        | Bool: whether or not the sentiment is very positive  |
+| isPositive()  |        | Bool: whether or not the sentiment is positive       |
+| isNeutral()   |        | Bool: whether or not the sentiment is neutral        |
+| isNegative()  |        | Bool: whether or not the sentiment is negative       |
+| isVNegative() |        | Bool: whether or not the sentiment is very negative  |
+
 
 ### Memory Management
 
