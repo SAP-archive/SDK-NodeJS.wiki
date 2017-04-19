@@ -58,19 +58,20 @@ function onMessage (message) {
 ##### Koa
 
 ```javascript
-var koa = require('koa')
+var Koa = require('koa')
 var bodyParser = require('koa-bodyparser')
 var recastai = require('recastai')
 
 var connect = new recastai.connect('YOUR_TOKEN')
 
-var app = express()
+var app = new Koa()
 
 /* Server setup */
-app.use(bodyParser.json())
-app.post('/', function(ctx) {
+app.use(bodyParser())
+app.use(function(ctx) {
   connect.handleMessage(ctx.request, ctx.response, onMessage)
 })
+app.listen(8080)
 
 function onMessage (message) {
   // Get the content of the message
