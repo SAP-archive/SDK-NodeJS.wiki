@@ -17,7 +17,7 @@ var client = recastai.Client('YOUR_REQUEST_TOKEN')
 
 Now you have to do:
 ```js
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var client = new recastai.request('YOUR_REQUEST_TOKEN')
 ```
@@ -46,7 +46,7 @@ var myBot = new Bot({ botId: 'YOUR BOT ID', userSlug: 'YOUR USER SLUG', userToke
 
 Now you can do it like that:
 ```js
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var myBot = new recastai.connect('YOUR_REQUEST_TOKEN')
 ```
@@ -56,7 +56,7 @@ We also made it easier to use, so now receiving a message on your bot and sendin
 ```js
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var connect = new recastai.connect('YOUR_TOKEN')
 
