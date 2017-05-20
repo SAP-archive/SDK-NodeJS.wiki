@@ -9,7 +9,7 @@ You can jump at the end of this page if you're looking for more detail on the **
 Start by instantiating either a **Client** or a **Request** object, as shown below:
 
 ```javascript
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var client = new recastai('YOUR_TOKEN')
 var request = client.request
