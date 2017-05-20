@@ -203,7 +203,7 @@ An instance of the Message class provides each of the following attributes:
 ```js
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var client = new recastai('YOUR_TOKEN')
 
@@ -237,7 +237,7 @@ function onMessage (message) {
 ```js
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var client = new recastai('YOUR_TOKEN')
 
