@@ -7,7 +7,7 @@ Once you've connected your bot to channels on the [platform](https://recast.ai),
 Start by instantiating either a **Client** or a **Connect** object, as shown below:
 
 ```js
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var client = new recastai('YOUR_TOKEN')
 var connect = client.connect
@@ -30,7 +30,7 @@ You can find more details on the message format your bot can send [here]().
 ```javascript
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var connect = new recastai.connect('YOUR_TOKEN')
 
@@ -60,7 +60,7 @@ function onMessage (message) {
 ```javascript
 var Koa = require('koa')
 var bodyParser = require('koa-bodyparser')
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var connect = new recastai.connect('YOUR_TOKEN')
 
@@ -93,7 +93,7 @@ This is a small example using both the **Connect** and the **Request** APIs to r
 ```javascript
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai')
+var recastai = require('recastai').default
 
 var client = new recastai('YOUR_TOKEN')
 
