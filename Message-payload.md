@@ -45,7 +45,7 @@ You can find more information [here](https://man.recast.ai).
     buttons: [
       {
         title: 'BUTTON_TITLE',
-        type: 'BUTTON_TYPE', // See Facebook Messenger button formats
+        type: 'BUTTON_TYPE', // 'postback', 'web_url' or 'phone_number'
         value: 'BUTTON_VALUE',
       }
     ],
