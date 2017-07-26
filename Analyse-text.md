@@ -76,7 +76,7 @@ An instance of the Response class provides each of the following attributes:
 | act         | String: the act of the processed sentence           |
 | type        | String: the type of the processed sentence          |
 | sentiment   | String: the sentiment of the processed sentence     |
-| entities    | Array[[Entity](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Entity)]: the array of entities                |
+| entities    | Object[Key: String (Entity Name), Value: [Entity](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Entity)]: the array of entities                |
 | processing_language    | String: the language used to process the input                   |
 | language    | String: the language of the input                   |
 | version     | String: the version of the json                     |
