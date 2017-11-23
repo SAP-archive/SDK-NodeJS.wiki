@@ -52,6 +52,7 @@ function onMessage (message) {
   // Add a reply, and send it
   message.addReply([{ type: 'text', content: 'Hello, world' }])
   message.reply()
+    .then(res => console.log('message sent'))
 }
 ```
 
@@ -83,6 +84,7 @@ function onMessage (message) {
   // Add a reply, and send it
   message.addReply([{ type: 'text', content: 'Hello, world' }])
   message.reply()
+    .then(res => console.log('message sent'))
 }
 ```
 
@@ -124,6 +126,7 @@ function onMessage (message) {
         // ...and send it back to the channel
         message.addReply([{ type: 'text', content: reply }])
         message.reply()
+          .then(res => console.log('message sent'))
       })
   }
 }
