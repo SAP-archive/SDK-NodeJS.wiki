@@ -12,11 +12,11 @@ Start by instantiating either a **Client** or a **Build** object, as shown below
 var recastai = require('recastai').default
 
 var client = new recastai('YOUR_TOKEN')
-var request = client.build
+var build = client.build
 
 // ...is the same as...
 
-var request = new recastai.build('YOUR_TOKEN')
+var build = new recastai.build('YOUR_TOKEN')
 ```
 
 
