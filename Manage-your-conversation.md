@@ -39,7 +39,7 @@ Each time you want to start a conversation, simply call *dialog* with a new conv
 
 #### Optional parameter
 
-If you want to start a conversation and fill your bot memory, you can pass an optional parameter, as follows
+If you want to start a conversation and fill your bot memory, you can pass an optional parameter, as follows:
 
 ```javascript
 build.dialog({'type': 'text', content: 'YOUR TEXT'}, { conversationId: 'CONVERSATION_ID' }, { my_key: 'my_value' })
@@ -50,7 +50,7 @@ build.dialog({'type': 'text', content: 'YOUR TEXT'}, { conversationId: 'CONVERSA
   .catch(err => console.error('Something went wrong', err))
 ```
 
-You can also specify a proxy
+You can also specify a proxy:
 
 ```javascript
 build.dialog({'type': 'text', content: 'YOUR TEXT'}, { conversationId: 'CONVERSATION_ID', proxy: 'my_proxy' })
