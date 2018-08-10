@@ -1,6 +1,6 @@
 You can use the [Recast.AI](http://recast.ai) API to analyse your text or your audio file, and extract useful information from it.
 
-You can jump at the end of this page if you're looking for more details on the **Response** returned by the calls to *analyseText* and *analyseFile* methods.
+You can jump at the end of this page if you're looking for more details on the **Response** returned by the calls to *analyseText* method.
 
 ## Usage
 
@@ -38,30 +38,9 @@ request.analyseText('YOUR_TEXT')
   })
 ```
 
-### Audio analysis
-
-Use the *analyseFile* method of the client, and after a call to our API, we return you a **Response** object containing the enriched entities extracted from your speech, the intents detected and some other useful information.
-
-*Please note that the length of the audio is limited to 10 seconds by call.*
-
-```javascript
-request.analyseFile('YOUR_FILE')
-  .then(function(res) {
-    // get the intent detected
-    var intent = res.intent()
-
-    // get all the location entities extracted from your speech
-    var locations = res.all('location')
-
-    // Do your code
-  }).catch(function(err) {
-    // Handle error
-  })
-```
-
 # Response
 
-A Response is generated after a call to either *analyseText* or *analyseFile* **Request** methods.
+A Response is generated after a call to the *analyseText* **Request** method.
 
 ### Attributes
 
