@@ -37,6 +37,30 @@ build.dialog({'type': 'text', content: 'YOUR TEXT'}, { conversationId: 'CONVERSA
 
 Each time you want to start a conversation, simply call *dialog* with a new conversation_id parameter and the conversation will be created automatically.
 
+#### Optional parameter
+
+If you want to start a conversation and fill your bot memory, you can pass an optional parameter, as follows
+
+```javascript
+build.dialog({'type': 'text', content: 'YOUR TEXT'}, { conversationId: 'CONVERSATION_ID' }, { my_key: 'my_value' })
+  .then(res => {
+    console.log(res.messages)
+    // Do your code
+  })
+  .catch(err => console.error('Something went wrong', err))
+```
+
+You can also specify a proxy
+
+```javascript
+build.dialog({'type': 'text', content: 'YOUR TEXT'}, { conversationId: 'CONVERSATION_ID', proxy: 'my_proxy' })
+  .then(res => {
+    console.log(res.messages)
+    // Do your code
+  })
+  .catch(err => console.error('Something went wrong', err))
+```
+
 #### Memory management
 
 Each conversation has an field called 'memory' used to store the data extracted from the input it receives.
