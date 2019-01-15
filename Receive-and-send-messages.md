@@ -1,20 +1,20 @@
-You can use the [Bot Connector](https://man.recast.ai) API to connect your bot to multiple channels, such as **Messenger**, **Slack** or **Kik**.
+You can use the [Bot Connector](https://cai.tools.sap/docs/api-reference) API to connect your bot to multiple channels, such as **Messenger**, **Slack** or **Kik**.
 
-Once you've connected your bot to channels on the [platform](https://recast.ai), you can use this SDK to receive and send messages.
+Once you've connected your bot to channels on the [platform](https://cai.tools.sap), you can use this SDK to receive and send messages.
 
 ## Usage
 
 Start by instantiating either a **Client** or a **Connect** object, as shown below:
 
 ```js
-var recastai = require('recastai').default
+var sapcai = require('sapcai').default
 
-var client = new recastai('YOUR_TOKEN')
+var client = new sapcai('YOUR_TOKEN')
 var connect = client.connect
 
 // ...is the same as...
 
-var connect = new recastai.connect('YOUR_TOKEN')
+var connect = new sapcai.connect('YOUR_TOKEN')
 ```
 
 ### Connect
@@ -23,16 +23,16 @@ You can now connect your bot, access all incoming messages and send replies acco
 
 This SDK currently works with Express and Koa >= 2.0.0. If you use another http server package, feel free to open an issue or a pull request, all contributions are welcome. :-)
 
-You can find more details on the message format your bot can send [here]().
+You can find more details on the message format your bot can send [here](https://cai.tools.sap/docs/concepts/structured-messages).
 
 ##### Express
 
 ```javascript
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai').default
+var sapcai = require('sapcai').default
 
-var connect = new recastai.connect('YOUR_TOKEN')
+var connect = new sapcai.connect('YOUR_TOKEN')
 
 var app = express()
 
@@ -61,9 +61,9 @@ function onMessage (message) {
 ```javascript
 var Koa = require('koa')
 var bodyParser = require('koa-bodyparser')
-var recastai = require('recastai').default
+var sapcai = require('sapcai').default
 
-var connect = new recastai.connect('YOUR_TOKEN')
+var connect = new sapcai.connect('YOUR_TOKEN')
 
 var app = new Koa()
 
@@ -88,16 +88,16 @@ function onMessage (message) {
 }
 ```
 
-### Connect with [Recast.AI](https://recast.ai)
+### Connect with [SAP Conversational AI](https://cai.tools.sap)
 
-This is a small example using both the **Connect** and the **Request** APIs to receive messages from a channel, send the content to [Recast.AI](https://recast.ai) to get back the bot reply, and send it back to the channel.
+This is a small example using both the **Connect** and the **Request** APIs to receive messages from a channel, send the content to [SAP Conversational AI](https://cai.tools.sap) to get back the bot reply, and send it back to the channel.
 
 ```javascript
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai').default
+var sapcai = require('sapcai').default
 
-var client = new recastai('YOUR_TOKEN')
+var client = new sapcai('YOUR_TOKEN')
 
 var app = express()
 
@@ -117,7 +117,7 @@ function onMessage (message) {
 
   // If it's a text message...
   if (type === 'text') {
-    // ...make a request to Recast.AI to get the bot reply...
+    // ...make a request to SAP Conversational AI to get the bot reply...
     client.request.converseText(content, { conversationToken: conversationToken })
       .then(function(res) {
         // ...extract the reply...
@@ -190,7 +190,7 @@ An instance of the Message class provides each of the following attributes:
 | content     | String: the content of the message                  |
 | type        | String: the type of the message                     |
 | conversationId     | String: the id of the conversation this message belongs to  |
-| recastToken | String: the [Recast.AI]() token of the bot |
+| sapcaiToken | String: the [SAP Conversational AI](https://cai.tools.sap) token of the bot |
 | chatId      | String: the native ID of the chat |
 | senderId    | String: the native ID of the message's sender |
 | attachment  | Object: the raw content of the message |
@@ -206,9 +206,9 @@ An instance of the Message class provides each of the following attributes:
 ```js
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai').default
+var sapcai = require('sapcai').default
 
-var client = new recastai('YOUR_TOKEN')
+var client = new sapcai('YOUR_TOKEN')
 
 var app = express()
 
@@ -240,9 +240,9 @@ function onMessage (message) {
 ```js
 var express = require('express')
 var bodyParser = require('body-parser')
-var recastai = require('recastai').default
+var sapcai = require('sapcai').default
 
-var client = new recastai('YOUR_TOKEN')
+var client = new sapcai('YOUR_TOKEN')
 
 var app = express()
 
