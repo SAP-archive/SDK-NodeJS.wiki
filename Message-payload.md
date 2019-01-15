@@ -5,7 +5,7 @@ Buttons can either be:
 * **web_url**: when this button is tapped, the Url in the value field is loaded.
 * **phone_number**: when this button is tapped, the phone number in the value field is called
 
-You can find more information [here](https://man.recast.ai).
+You can find more information [here](https://cai.tools.sap/docs/api-reference).
 ## Payloads
 
 Here's the list of the different payloads you can send. Every payloads work with every channels, even if a carousel will look better on a channel like Messenger than on a SMS-based channel like Twilio or Callr.
