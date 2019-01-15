@@ -1,4 +1,4 @@
-You can use the [SAP Conversational AI](http://SAP Conversational AI) API to analyse your text or your audio file, and extract useful information from it.
+You can use the [SAP Conversational AI](https://cai.tools.sap) API to analyse your text or your audio file, and extract useful information from it.
 
 You can jump at the end of this page if you're looking for more details on the **Response** returned by the calls to *analyseText* method.
 
